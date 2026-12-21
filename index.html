@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jozef Bucko · Computational cosmology</title>
-  <meta name="description" content="Jozef Bucko, postdoctoral researcher at ETH Zurich: computational and data-driven cosmology, dark matter, dark energy and neutrinos with GPU supercomputers and AI.">
+  <meta name="description" content="Jozef Bucko, postdoctoral researcher at ETH Zurich: computational and data-driven cosmology: simulation-based forward modelling, baryonic feedback, GPU simulations and AI for dark energy, neutrinos and dark matter.">
   <meta property="og:title" content="Jozef Bucko · Computational cosmology">
-  <meta property="og:description" content="Simulating the Universe on GPU supercomputers and using AI to learn what dark matter, dark energy and neutrinos are.">
+  <meta property="og:description" content="Forward-modelling the Universe on GPU supercomputers and using AI to read what galaxy surveys tell us about dark energy, neutrinos, baryons and dark matter.">
   <meta property="og:image" content="media/hero_placeholder.jpg">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -31,8 +31,8 @@
        aria-label="Dark matter around a galaxy cluster in one of my GPU simulations"></div>
   <div class="hero-text">
     <h1>Jozef Bucko</h1>
-    <p class="lede">I simulate the Universe on GPU supercomputers and use AI to learn what dark matter,
-      dark energy and neutrinos are.</p>
+    <p class="lede">I forward-model the Universe on GPU supercomputers and use AI to read what galaxy surveys
+      tell us about dark energy, neutrinos, baryons and dark matter.</p>
     <p class="affil">Postdoctoral researcher · ETH Zurich</p>
   </div>
   <a class="scroll-cue" href="#about">Scroll</a>
@@ -57,7 +57,7 @@
       <div><b>290k</b><span>GPU-hours on the Alps supercomputer, as PI or scientific lead</span></div>
       <div><b>69 billion</b><span>particles in a single simulation run</span></div>
       <div><b>19</b><span>papers, 13 peer-reviewed</span></div>
-      <div><b>11</b><span>students supervised: BSc, MSc and PhD</span></div>
+      <div><b>11</b><span>students mentored: 8 BSc/MSc supervised, 3 PhD co-supervised</span></div>
     </div>
   </div>
 </section>
@@ -66,71 +66,97 @@
 <section id="research">
   <div class="wrap">
     <p class="kicker reveal">Research</p>
-    <h2 class="reveal">Four questions I work on</h2>
+    <h2 class="reveal">Five lines of research</h2>
+
+    <article class="story reveal">
+      <div class="story-media placeholder">Animation: posterior contours tightening as probes are combined (mock analysis)</div>
+      <div>
+        <span class="tag">1 · Simulation-based forward modelling</span>
+        <h3>Reading cosmology from the full maps</h3>
+        <p>Galaxy surveys contain far more information than the two-point statistics traditionally extracted from
+          them. I build simulation-based analyses that forward-model the observations end to end, from the
+          initial conditions to the survey maps, and let neural networks learn what in the maps carries information
+          about dark energy, neutrino mass and the clumpiness of matter. The analyses combine several probes at once:
+          the lensing of galaxy shapes, galaxy clustering and the lensing of the cosmic microwave background, with
+          baryonic physics modelled explicitly, and are trained on thousands of GPU simulations.</p>
+        <ul class="refs">
+          <li>Thomsen, Bucko et al. (DES), PRD 113 (2026): deep-learning, map-based analysis of DES Year 3</li>
+          <li>DISCOFalcon: joint simulation-based analysis of DES, DESI and Planck (in preparation)</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="story reveal">
+      <div class="story-media placeholder">Visual: dark-matter-only vs. baryonified density field, and the tSZ sky</div>
+      <div>
+        <span class="tag">2 · Baryonic feedback</span>
+        <h3>How much do black holes reshape the cosmic web?</h3>
+        <p>Gas heated and expelled by active galactic nuclei moves matter around on exactly the scales where surveys
+          are most sensitive. With baryonification, gas and stars are painted onto dark-matter simulations with a
+          physically motivated model, so that this feedback can be calibrated on X-ray gas fractions and on kinetic
+          and thermal Sunyaev-Zel'dovich observations, and cross-correlated with the large-scale structure,
+          without running full hydrodynamical simulations.</p>
+        <ul class="refs">
+          <li>Schneider, Kovač, Bucko et al., JCAP (2025): Baryonification I</li>
+          <li>Kovač et al., JCAP (2025): X-ray and kSZ constraints on feedback</li>
+          <li>Bucko et al. (2026): Baryonification IV, X-ray gas fractions</li>
+          <li>Kovač et al. (2026): Baryonification V, tSZ maps from lightcones</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="story reveal">
+      <div class="story-media placeholder">Movie: the cosmic web forming, and a cluster swallowing its substructure</div>
+      <div>
+        <span class="tag">3 · Cosmological simulations</span>
+        <h3>Simulating the Universe at the precision of the next surveys</h3>
+        <p>Surveys like Euclid will measure the cosmic web to percent precision, so the simulations used to
+          interpret them must be at least as precise, and fast enough to run by the thousand. I develop gravity-only
+          N-body codes for the GPU supercomputer Alps at the Swiss National Supercomputing Centre: a differentiable
+          JAX code that scales to 128 GPUs and 69&nbsp;billion particles, and the GPU version of PKDGRAV3, both producing
+          halo and subhalo catalogues and full-sky lightcones on the fly.</p>
+        <ul class="refs">
+          <li>Scientific lead: Swiss AI Initiative project <i>Differentiable Cosmology Driven by AI at Scale</i></li>
+          <li>PI: CSCS Development Project (240k GPU-hours, 2026/27)</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="story reveal">
+      <div class="story-media placeholder">Wipe: fast simulation → AI-corrected → full N-body</div>
+      <div>
+        <span class="tag">4 · AI in cosmology</span>
+        <h3>Teaching networks to fill in what simulations cannot afford</h3>
+        <p>Machine learning runs through all of the above. Flow-matching generative models correct fast,
+          differentiable simulations (DISCO-DJ) so that their maps match full N-body runs at a fraction of the cost,
+          which makes analyses with thousands of simulations possible. Generative models paint hydrodynamical gas
+          onto dark-matter-only simulations, giving X-ray and Sunyaev-Zel'dovich observables without running
+          hydrodynamics. Within the Dark Energy Survey, deep networks compress survey maps into the statistics
+          that carry cosmological information.</p>
+        <ul class="refs">
+          <li>PI: <i>Baryon painting using generative AI</i>, COSMA (Durham), 2025</li>
+          <li>co-I: NERSC Generative AI for Science, <i>DES+DESC GenAI for Cosmology</i>, 2024</li>
+          <li>Thomsen, Bucko et al. (DES), PRD 113 (2026)</li>
+        </ul>
+      </div>
+    </article>
 
     <article class="story reveal">
       <div class="story-media placeholder">Movie: decaying vs. standard dark matter, side by side</div>
       <div>
-        <span class="tag">Dark matter</span>
-        <h3>Is dark matter stable?</h3>
-        <p>If dark matter particles slowly decay, galaxies and clusters lose mass over cosmic time and the
-          clumpiness of the late Universe drops. I model these scenarios with N-body simulations and emulators
-          and test them against weak gravitational lensing and the cosmic microwave background to constrain
-          how fast dark matter can decay.</p>
+        <span class="tag">5 · The nature of dark matter</span>
+        <h3>Is dark matter cold, stable and collisionless?</h3>
+        <p>The standard model assumes it is, but the data allow alternatives: dark matter that slowly decays,
+          a warm or hot sub-component, or dark matter that interacts with radiation in the early Universe. Each
+          leaves its imprint on the clustering of matter. I model these scenarios with N-body simulations and
+          emulators, test them against weak lensing and the cosmic microwave background, and forecast what
+          Euclid will be able to tell.</p>
         <ul class="refs">
-          <li>Bucko, Giri &amp; Schneider, A&amp;A 672 (2023)</li>
+          <li>Bucko, Giri &amp; Schneider, A&amp;A 672 (2023): decaying dark matter</li>
           <li>Bucko et al., A&amp;A 683 (2024): two-body decays</li>
-          <li>Euclid Collaboration, A&amp;A 693 (2025): non-standard dark matter in Euclid</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="story reveal">
-      <div class="story-media placeholder">Animation: lensing, galaxy and CMB maps on a rotating sky</div>
-      <div>
-        <span class="tag">Dark energy &amp; neutrinos</span>
-        <h3>What drives cosmic acceleration, and how heavy are neutrinos?</h3>
-        <p>Different probes see the same cosmic web from different angles: the distortion of galaxy shapes by
-          gravitational lensing, the clustering of galaxies, and the lensing of the cosmic microwave background.
-          I combine them in a single simulation-based analysis, with neural networks that learn what in the maps
-          carries information about dark energy and neutrino mass, trained on thousands of GPU simulations.</p>
-        <ul class="refs">
-          <li>Thomsen, Bucko et al. (DES), PRD 113 (2026): deep-learning analysis of DES Year 3</li>
-          <li>Joint analysis of DES, DESI and Planck: in preparation</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="story reveal">
-      <div class="story-media placeholder">Visual: dark-matter-only vs. baryonified density field</div>
-      <div>
-        <span class="tag">Baryons</span>
-        <h3>How much do galaxies reshape the cosmic web?</h3>
-        <p>Gas heated and expelled by black holes moves matter around on the scales where surveys are most
-          sensitive. Baryonification captures this physics on top of dark-matter simulations, calibrated with
-          X-ray and Sunyaev-Zel'dovich observations, so that cosmological analyses can account for it without
-          running full hydrodynamical simulations.</p>
-        <ul class="refs">
-          <li>Schneider, Kovač, Bucko et al., JCAP (2025)</li>
-          <li>Kovač et al., JCAP (2025)</li>
-          <li>Bucko et al., Baryonification IV (2026)</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="story reveal">
-      <div class="story-media placeholder">Interactive: fly through a simulated box in 3D</div>
-      <div>
-        <span class="tag">Simulations at scale</span>
-        <h3>How do you simulate a Universe precise enough for the next surveys?</h3>
-        <p>Surveys like Euclid will measure the cosmic web to percent precision, so the simulations used to
-          interpret them must be at least as precise. I develop GPU N-body codes for the Alps supercomputer at the
-          Swiss National Supercomputing Centre: a differentiable JAX code that scales to 128 GPUs with
-          69&nbsp;billion particles, and the GPU version of PKDGRAV3, with halo catalogues and full-sky lightcones
-          produced on the fly.</p>
-        <ul class="refs">
-          <li>Scientific lead: Swiss AI Initiative project <i>Differentiable Cosmology Driven by AI at Scale</i></li>
-          <li>PI: CSCS Development Project (240k GPU-hours, 2026/27)</li>
+          <li>Hervas Peters et al., A&amp;A 687 (2024): hot dark matter sub-species</li>
+          <li>Euclid Collaboration, A&amp;A 693 (2025): decaying, interacting and warm-cold dark matter in Euclid</li>
+          <li>Montandon et al. (2026): halo abundance in decaying dark matter</li>
         </ul>
       </div>
     </article>
@@ -185,7 +211,10 @@
       </ul>
       <p class="kicker" style="margin-top:56px">Mentoring &amp; teaching</p>
       <ul class="list">
-        <li><span>Supervised 3 PhD, 6 MSc and 2 BSc students</span><span>2021–</span></li>
+        <li><span>Supervised 6 MSc and 2 BSc students</span><span>2021–</span></li>
+        <li><span>Co-supervised 3 PhD students (day-to-day supervision)</span><span>2021–</span></li>
+        <li><span>Teaching assistant, Cosmological Probes (ETH Zurich)</span><span></span></li>
+        <li><span>Teaching assistant, Astrophysics I (ETH Zurich)</span><span></span></li>
         <li><span>Teaching assistant, High-Performance Computing (UZH)</span><span>2021–22</span></li>
       </ul>
     </div>
