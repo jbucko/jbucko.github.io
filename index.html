@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jozef Bucko · Computational cosmology</title>
+  <meta name="description" content="Jozef Bucko, postdoctoral researcher at ETH Zurich: computational and data-driven cosmology, dark matter, dark energy and neutrinos with GPU supercomputers and AI.">
+  <meta property="og:title" content="Jozef Bucko · Computational cosmology">
+  <meta property="og:description" content="Simulating the Universe on GPU supercomputers and using AI to learn what dark matter, dark energy and neutrinos are.">
+  <meta property="og:image" content="media/hero_placeholder.jpg">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="brand" href="#top">Jozef Bucko</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#talks">Talks &amp; grants</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ======================= HERO ======================= -->
+<header class="hero" id="top">
+  <!-- Replace with a fly-through movie once rendered:
+       <video class="hero-media" autoplay muted loop playsinline poster="media/hero_placeholder.jpg"><source src="media/hero.webm" type="video/webm"><source src="media/hero.mp4" type="video/mp4"></video> -->
+  <div class="hero-media" style="background-image:url('media/hero_placeholder.jpg')" role="img"
+       aria-label="Dark matter around a galaxy cluster in one of my GPU simulations"></div>
+  <div class="hero-text">
+    <h1>Jozef Bucko</h1>
+    <p class="lede">I simulate the Universe on GPU supercomputers and use AI to learn what dark matter,
+      dark energy and neutrinos are.</p>
+    <p class="affil">Postdoctoral researcher · ETH Zurich</p>
+  </div>
+  <a class="scroll-cue" href="#about">Scroll</a>
+</header>
+
+<!-- ======================= ABOUT ======================= -->
+<section id="about">
+  <div class="wrap">
+    <p class="kicker reveal">About</p>
+    <h2 class="reveal">Computational and data-driven cosmology</h2>
+    <p class="intro reveal">Most of the Universe is invisible: dark matter and dark energy make up 95&nbsp;% of it,
+      and we still do not know what either one is. I work on reading their imprint in the largest maps of the sky,
+      from galaxy surveys to the cosmic microwave background.</p>
+    <p class="muted reveal">My approach is end to end. I build GPU simulation codes that model the Universe at the
+      precision these surveys demand, design machine-learning and statistical methods that extract every bit of
+      information from the data, and stress-test the results before trusting them. I am a postdoc in the
+      Cosmology group of Alexandre Refregier at the Institute for Particle Physics and Astrophysics, ETH Zurich,
+      after a PhD with Aurel Schneider at the University of Zurich. I am a member of the Dark Energy Survey and
+      Euclid collaborations and of the Swiss AI Initiative.</p>
+
+    <div class="numbers reveal">
+      <div><b>290k</b><span>GPU-hours on the Alps supercomputer, as PI or scientific lead</span></div>
+      <div><b>69 billion</b><span>particles in a single simulation run</span></div>
+      <div><b>19</b><span>papers, 13 peer-reviewed</span></div>
+      <div><b>11</b><span>students supervised: BSc, MSc and PhD</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= RESEARCH ======================= -->
+<section id="research">
+  <div class="wrap">
+    <p class="kicker reveal">Research</p>
+    <h2 class="reveal">Four questions I work on</h2>
+
+    <article class="story reveal">
+      <div class="story-media placeholder">Movie: decaying vs. standard dark matter, side by side</div>
+      <div>
+        <span class="tag">Dark matter</span>
+        <h3>Is dark matter stable?</h3>
+        <p>If dark matter particles slowly decay, galaxies and clusters lose mass over cosmic time and the
+          clumpiness of the late Universe drops. I model these scenarios with N-body simulations and emulators
+          and test them against weak gravitational lensing and the cosmic microwave background to constrain
+          how fast dark matter can decay.</p>
+        <ul class="refs">
+          <li>Bucko, Giri &amp; Schneider, A&amp;A 672 (2023)</li>
+          <li>Bucko et al., A&amp;A 683 (2024): two-body decays</li>
+          <li>Euclid Collaboration, A&amp;A 693 (2025): non-standard dark matter in Euclid</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="story reveal">
+      <div class="story-media placeholder">Animation: lensing, galaxy and CMB maps on a rotating sky</div>
+      <div>
+        <span class="tag">Dark energy &amp; neutrinos</span>
+        <h3>What drives cosmic acceleration, and how heavy are neutrinos?</h3>
+        <p>Different probes see the same cosmic web from different angles: the distortion of galaxy shapes by
+          gravitational lensing, the clustering of galaxies, and the lensing of the cosmic microwave background.
+          I combine them in a single simulation-based analysis, with neural networks that learn what in the maps
+          carries information about dark energy and neutrino mass, trained on thousands of GPU simulations.</p>
+        <ul class="refs">
+          <li>Thomsen, Bucko et al. (DES), PRD 113 (2026): deep-learning analysis of DES Year 3</li>
+          <li>Joint analysis of DES, DESI and Planck: in preparation</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="story reveal">
+      <div class="story-media placeholder">Visual: dark-matter-only vs. baryonified density field</div>
+      <div>
+        <span class="tag">Baryons</span>
+        <h3>How much do galaxies reshape the cosmic web?</h3>
+        <p>Gas heated and expelled by black holes moves matter around on the scales where surveys are most
+          sensitive. Baryonification captures this physics on top of dark-matter simulations, calibrated with
+          X-ray and Sunyaev-Zel'dovich observations, so that cosmological analyses can account for it without
+          running full hydrodynamical simulations.</p>
+        <ul class="refs">
+          <li>Schneider, Kovač, Bucko et al., JCAP (2025)</li>
+          <li>Kovač et al., JCAP (2025)</li>
+          <li>Bucko et al., Baryonification IV (2026)</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="story reveal">
+      <div class="story-media placeholder">Interactive: fly through a simulated box in 3D</div>
+      <div>
+        <span class="tag">Simulations at scale</span>
+        <h3>How do you simulate a Universe precise enough for the next surveys?</h3>
+        <p>Surveys like Euclid will measure the cosmic web to percent precision, so the simulations used to
+          interpret them must be at least as precise. I develop GPU N-body codes for the Alps supercomputer at the
+          Swiss National Supercomputing Centre: a differentiable JAX code that scales to 128 GPUs with
+          69&nbsp;billion particles, and the GPU version of PKDGRAV3, with halo catalogues and full-sky lightcones
+          produced on the fly.</p>
+        <ul class="refs">
+          <li>Scientific lead: Swiss AI Initiative project <i>Differentiable Cosmology Driven by AI at Scale</i></li>
+          <li>PI: CSCS Development Project (240k GPU-hours, 2026/27)</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= PUBLICATIONS ======================= -->
+<section id="publications">
+  <div class="wrap">
+    <p class="kicker reveal">Publications</p>
+    <h2 class="reveal">Papers</h2>
+    <div class="pub-filter reveal">
+      <button class="on" data-f="all">All</button>
+      <button data-f="first">First author</button>
+      <button data-f="journal">Peer-reviewed</button>
+      <button data-f="preprint">Preprints</button>
+    </div>
+    <ol class="pubs" id="pub-list"></ol>
+    <p class="muted" style="margin-top:22px">Full and current list on
+      <a href="https://scholar.google.com/citations?user=lSEHTZkAAAAJ">Google Scholar</a>.</p>
+  </div>
+</section>
+
+<!-- ======================= TALKS & GRANTS ======================= -->
+<section id="talks">
+  <div class="wrap cols">
+    <div class="reveal">
+      <p class="kicker">Talks</p>
+      <h2>Selected talks</h2>
+      <ul class="list">
+        <li><span><span class="badge">Invited</span>University of Oxford</span><span>2027</span></li>
+        <li><span><span class="badge">Invited</span>European Astronomical Society Annual Meeting</span><span>2027</span></li>
+        <li><span>Cosmic Rhythms, Rio de Janeiro</span><span>2026</span></li>
+        <li><span>New Synergies in Multi-Probe Cosmology, Santa Barbara</span><span>2026</span></li>
+        <li><span>Reconstructing the Universe, Taiwan</span><span>2025</span></li>
+        <li><span>Simulations &amp; ML for Cosmology, New York</span><span>2024</span></li>
+        <li><span>DES Collaboration Meeting, S'Agaró</span><span>2024</span></li>
+        <li><span>Future Science with CMB × LSS, Kyoto</span><span>2023</span></li>
+        <li><span>Cosmology with the Large-Scale Structure, San Sebastián</span><span>2023</span></li>
+        <li><span>Euclid Consortium Meeting, Oslo</span><span>2022</span></li>
+        <li><span>Weak Lensing beyond 2PT, Kyoto</span><span>2022</span></li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <p class="kicker">Grants</p>
+      <h2>Compute &amp; funding</h2>
+      <ul class="list">
+        <li><span>PI, CSCS Development Project: 240k GH200 GPU-hours</span><span>2026/27</span></li>
+        <li><span>co-PI &amp; scientific lead, Swiss AI Initiative: <i>Differentiable Cosmology Driven by AI at Scale</i>, 50k GPU-hours</span><span>2026</span></li>
+        <li><span>PI, <i>Baryon painting using generative AI</i>, COSMA (Durham)</span><span>2025</span></li>
+        <li><span>co-I, NERSC Generative AI for Science: <i>DES+DESC GenAI for Cosmology</i>, 40k GPU-hours</span><span>2024</span></li>
+      </ul>
+      <p class="kicker" style="margin-top:56px">Mentoring &amp; teaching</p>
+      <ul class="list">
+        <li><span>Supervised 3 PhD, 6 MSc and 2 BSc students</span><span>2021–</span></li>
+        <li><span>Teaching assistant, High-Performance Computing (UZH)</span><span>2021–22</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACT ======================= -->
+<section id="contact" class="contact">
+  <div class="wrap reveal">
+    <p class="kicker">Contact</p>
+    <h2>Get in touch</h2>
+    <p class="muted">Institute for Particle Physics and Astrophysics, ETH Zurich, Wolfgang-Pauli-Strasse 27, 8093 Zurich</p>
+    <div class="links">
+      <a href="mailto:jbucko@phys.ethz.ch">jbucko@phys.ethz.ch</a>
+      <a href="https://scholar.google.com/citations?user=lSEHTZkAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0000-0002-1662-1042">ORCID</a>
+      <a href="https://github.com/jbucko">GitHub</a>
+      <a href="https://www.linkedin.com/in/jozef-bucko-2946a91a8">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="year"></span> Jozef Bucko · Images from my own simulations</footer>
+
+<script src="assets/js/pubs.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
