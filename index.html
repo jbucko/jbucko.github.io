@@ -6,7 +6,7 @@
   <title>Jozef Bucko · Computational cosmology</title>
   <meta name="description" content="Jozef Bucko, postdoctoral researcher at ETH Zurich: computational and data-driven cosmology: simulation-based forward modelling, baryonic feedback, GPU simulations and AI for dark energy, neutrinos and dark matter.">
   <meta property="og:title" content="Jozef Bucko · Computational cosmology">
-  <meta property="og:description" content="Forward-modelling the Universe on GPU supercomputers and using AI to read what galaxy surveys tell us about dark energy, neutrinos, baryons and dark matter.">
+  <meta property="og:description" content="Forward-modelling the Universe across its observational windows, with GPU supercomputers and AI, to learn about dark matter, dark energy and the physics of baryons.">
   <meta property="og:image" content="media/hero_placeholder.jpg">
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
@@ -17,6 +17,7 @@
   <ul>
     <li><a href="#about">About</a></li>
     <li><a href="#research">Research</a></li>
+    <li><a href="#students">Students</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#talks">Talks &amp; grants</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -31,8 +32,8 @@
        aria-label="Dark matter around a galaxy cluster in one of my GPU simulations"></div>
   <div class="hero-text">
     <h1>Jozef Bucko</h1>
-    <p class="lede">I forward-model the Universe on GPU supercomputers and use AI to read what galaxy surveys
-      tell us about dark energy, neutrinos, baryons and dark matter.</p>
+    <p class="lede">I forward-model the Universe across its observational windows, and use GPU supercomputers
+      and AI to read what they tell us about dark matter, dark energy and the physics of baryons.</p>
     <p class="affil">Postdoctoral researcher · ETH Zurich</p>
   </div>
   <a class="scroll-cue" href="#about">Scroll</a>
@@ -42,23 +43,22 @@
 <section id="about">
   <div class="wrap">
     <p class="kicker reveal">About</p>
-    <h2 class="reveal">Computational and data-driven cosmology</h2>
-    <p class="intro reveal">Most of the Universe is invisible: dark matter and dark energy make up 95&nbsp;% of it,
-      and we still do not know what either one is. I work on reading their imprint in the largest maps of the sky,
-      from galaxy surveys to the cosmic microwave background.</p>
-    <p class="muted reveal">My approach is end to end. I build GPU simulation codes that model the Universe at the
-      precision these surveys demand, design machine-learning and statistical methods that extract every bit of
-      information from the data, and stress-test the results before trusting them. I am a postdoc in the
-      Cosmology group of Alexandre Refregier at the Institute for Particle Physics and Astrophysics, ETH Zurich,
-      after a PhD with Aurel Schneider at the University of Zurich. I am a member of the Dark Energy Survey and
-      Euclid collaborations and of the Swiss AI Initiative.</p>
-
-    <div class="numbers reveal">
-      <div><b>290k</b><span>GPU-hours on the Alps supercomputer, as PI or scientific lead</span></div>
-      <div><b>69 billion</b><span>particles in a single simulation run</span></div>
-      <div><b>19</b><span>papers, 13 peer-reviewed</span></div>
-      <div><b>11</b><span>students mentored: 8 BSc/MSc supervised, 3 PhD co-supervised</span></div>
-    </div>
+    <h2 class="reveal">Forward-modelling the Universe</h2>
+    <p class="intro reveal">I am a cosmologist at ETH Zurich. I build forward models of the Universe as several
+      observational windows see it at once: the weak lensing of galaxy shapes, galaxy clustering, the lensing of the
+      cosmic microwave background, and probes driven by baryonic physics, such as the Sunyaev-Zel'dovich effect and
+      X-ray emission from hot gas. Comparing these models with survey data, pixel by pixel rather than through a few
+      summary numbers, is how I try to learn what dark matter and dark energy are.</p>
+    <p class="muted reveal">This is computationally demanding. A single analysis needs thousands of simulated
+      universes, so much of my work is about making them possible: running large gravity simulations efficiently on
+      GPU supercomputers, and using AI to compress the data, correct fast approximate simulations and extract the
+      information they contain. I am particularly interested in baryons, both as the main uncertainty in reading the
+      cosmic web and as a source of information when lensing and clustering are combined with X-ray and
+      Sunyaev-Zel'dovich observations, and in dark matter beyond the standard model, from particles that slowly
+      decay to warm or interacting dark matter.</p>
+    <p class="muted reveal">I am a postdoc in the group of Alexandre Refregier at ETH Zurich, after a PhD with Aurel
+      Schneider at the University of Zurich, and a member of the Dark Energy Survey, Euclid and the Swiss AI
+      Initiative.</p>
   </div>
 </section>
 
@@ -66,7 +66,7 @@
 <section id="research">
   <div class="wrap">
     <p class="kicker reveal">Research</p>
-    <h2 class="reveal">Five lines of research</h2>
+    <h2 class="reveal">A few research problems I like to think about</h2>
 
     <article class="story reveal">
       <div class="story-media placeholder">Animation: posterior contours tightening as probes are combined (mock analysis)</div>
@@ -118,6 +118,7 @@
         <ul class="refs">
           <li>Scientific lead: Swiss AI Initiative project <i>Differentiable Cosmology Driven by AI at Scale</i></li>
           <li>PI: CSCS Development Project (240k GPU-hours, 2026/27)</li>
+          <li>Hitz, Hennig, Bucko et al. (2026): augmenting CosmoGridV1 with low-mass halos for 21 cm intensity mapping</li>
         </ul>
       </div>
     </article>
@@ -141,8 +142,17 @@
       </div>
     </article>
 
-    <article class="story reveal">
-      <div class="story-media placeholder">Movie: decaying vs. standard dark matter, side by side</div>
+    <article class="story full reveal">
+      <div class="story-media wide">
+        <video autoplay muted loop playsinline preload="metadata" poster="media/ddm_vs_lcdm.jpg"
+               aria-label="The same galaxy cluster in standard and in decaying dark matter, from redshift 2.35 to today">
+          <source src="media/ddm_vs_lcdm.webm" type="video/webm">
+          <source src="media/ddm_vs_lcdm.mp4" type="video/mp4">
+        </video>
+        <div class="caption">The most massive cluster of a 1 Gpc/h simulation, followed from z = 2.35 to today, in standard
+          cold dark matter (left) and with decaying dark matter (right, illustrative model). Same initial conditions;
+          cross-fades between snapshots.</div>
+      </div>
       <div>
         <span class="tag">5 · The nature of dark matter</span>
         <h3>Is dark matter cold, stable and collisionless?</h3>
@@ -160,6 +170,36 @@
         </ul>
       </div>
     </article>
+  </div>
+</section>
+
+<!-- ======================= STUDENTS ======================= -->
+<section id="students">
+  <div class="wrap cols">
+    <div class="reveal">
+      <p class="kicker">Students</p>
+      <h2>Working with students</h2>
+      <p>I enjoy supervising students. Helping someone go from a first question to a result of their own is one of
+        the best parts of research. Projects range from running and analysing simulations to machine-learning
+        methods for survey data.</p>
+      <p class="muted">So far I have supervised six master's and two bachelor's students, and co-supervised three
+        PhD students on a day-to-day basis. If you are a student at ETH Zurich or the University of Zurich looking
+        for a project in computational cosmology, feel free to get in touch.</p>
+    </div>
+    <div class="reveal">
+      <!-- Supervised projects: uncomment once the list is filled in
+      <p class="kicker">Supervised projects</p>
+      <ul class="list" id="student-list">
+        <li><span>Name, MSc: project title</span><span>year</span></li>
+      </ul>
+      -->
+      <p class="kicker">Teaching</p>
+      <ul class="list">
+        <li><span>Teaching assistant, Cosmological Probes (ETH Zurich)</span><span></span></li>
+        <li><span>Teaching assistant, Astrophysics I (ETH Zurich)</span><span></span></li>
+        <li><span>Teaching assistant, High-Performance Computing (UZH)</span><span>2021–22</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -208,14 +248,6 @@
         <li><span>co-PI &amp; scientific lead, Swiss AI Initiative: <i>Differentiable Cosmology Driven by AI at Scale</i>, 50k GPU-hours</span><span>2026</span></li>
         <li><span>PI, <i>Baryon painting using generative AI</i>, COSMA (Durham)</span><span>2025</span></li>
         <li><span>co-I, NERSC Generative AI for Science: <i>DES+DESC GenAI for Cosmology</i>, 40k GPU-hours</span><span>2024</span></li>
-      </ul>
-      <p class="kicker" style="margin-top:56px">Mentoring &amp; teaching</p>
-      <ul class="list">
-        <li><span>Supervised 6 MSc and 2 BSc students</span><span>2021–</span></li>
-        <li><span>Co-supervised 3 PhD students (day-to-day supervision)</span><span>2021–</span></li>
-        <li><span>Teaching assistant, Cosmological Probes (ETH Zurich)</span><span></span></li>
-        <li><span>Teaching assistant, Astrophysics I (ETH Zurich)</span><span></span></li>
-        <li><span>Teaching assistant, High-Performance Computing (UZH)</span><span>2021–22</span></li>
       </ul>
     </div>
   </div>

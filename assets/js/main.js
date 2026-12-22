@@ -46,5 +46,10 @@
   );
   render("all");
 
+  // Respect reduced-motion: pause looping videos and show their poster frame.
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll("video[autoplay]").forEach((v) => { v.removeAttribute("autoplay"); v.pause(); });
+  }
+
   document.getElementById("year").textContent = new Date().getFullYear();
 })();

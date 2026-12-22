@@ -1,6 +1,9 @@
 // Publication list. Source: Google Scholar profile (Dec 2026), duplicates and abstracts removed.
 // type: "journal" | "preprint". first: true if first author. Add new papers at the top.
 window.PUBS = [
+  { year: 2026, type: "preprint", first: false, arxiv: "2612.29258",
+    title: "Augmenting CosmoGridV1 N-body simulations with low-mass halos for 21 cm intensity mapping",
+    authors: "P. Hitz, J. Hennig, J. Bucko, D. Crichton, A. Refregier", venue: "arXiv preprint" },
   { year: 2026, type: "preprint", first: false, arxiv: "2612.22829",
     title: "Redshift dependence of baryonic feedback from kinematic Sunyaev-Zel'dovich profiles and X-ray gas fractions",
     authors: "A. Schneider, A. Nicola, J. Bucko, M. Kovač, R. Reischke, S. K. Giri, K. Sharma et al.", venue: "arXiv preprint" },
