@@ -131,7 +131,7 @@ h3 { font-size: 24px; margin: 0 0 12px; }
 .pubs .a { color: var(--ink-2); font-size: 15px; }
 .pubs .a b { color: var(--ink); font-weight: 600; }
 .pubs .v { color: var(--ink-3); font-size: 14px; }
-.pubs .first { color: var(--ochre); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin-left: 8px; }
+.hero .wip { display: inline-block; margin: 0 0 22px; padding: 5px 14px; border: 1px solid var(--ochre); border-radius: 999px; color: var(--ochre); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; background: rgba(7,7,12,.45); }
 
 /* talks, grants, people: simple two-column lists */
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }

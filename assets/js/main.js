@@ -34,7 +34,7 @@
       const link = p.arxiv ? `https://arxiv.org/abs/${p.arxiv}` : p.url || null;
       const title = link ? `<a href="${link}">${esc(p.title)}</a>` : esc(p.title);
       const venue = p.venue + (p.arxiv && p.type === "journal" ? ` · arXiv:${p.arxiv}` : "");
-      return `<li><span class="yr">${p.year}</span><div><div class="t">${title}${p.first ? '<span class="first">first author</span>' : ""}</div>
+      return `<li><span class="yr">${p.year}</span><div><div class="t">${title}</div>
               <div class="a">${authors}</div><div class="v">${esc(venue)}</div></div></li>`;
     }).join("");
   }
